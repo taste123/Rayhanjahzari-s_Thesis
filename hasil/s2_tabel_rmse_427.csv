@@ -1,0 +1,10 @@
+Metode,R2,RMSE,MAE,MAPE,SD_RMSE
+Baseline (rata-rata latih),-0.1185,0.324,0.2691,45.977,
+Linear Regression,0.033,0.3013,0.2442,40.7288,
+Random Forest,0.0117,0.3046,0.2476,41.0494,
+XGBoost,-0.0108,0.3081,0.2523,42.094,
+LSTM (rata-rata 20 seed),0.0024,0.306,0.2437,40.1706,0.0031
+Stacking A (rata-rata 20 seed),0.1286,0.286,0.2248,35.5468,0.0003
+Stacking B (rata-rata 20 seed),0.1296,0.2859,0.226,36.0967,0.0003
+"Stacking tanpa LSTM (RF+XGB, Linear Regression)",0.1236,0.2868,0.2265,35.9773,
+"Stacking tanpa LSTM (RF+XGB+LR, Ridge)",0.1269,0.2863,0.2268,36.3136,

@@ -1,0 +1,37 @@
+kondisi,metode,skill_retention_%
+rho10_k1,LR,99.2082
+rho10_k1,RF,97.7747
+rho10_k1,XGBoost,97.5465
+rho10_k1,LSTM,96.8144
+rho10_k1,Stacking A,99.5485
+rho10_k1,Stacking B,99.6752
+rho20_k1,LR,99.7593
+rho20_k1,RF,96.8186
+rho20_k1,XGBoost,101.4109
+rho20_k1,LSTM,96.0516
+rho20_k1,Stacking A,98.923
+rho20_k1,Stacking B,99.3946
+rho30_k1,LR,98.0239
+rho30_k1,RF,94.2807
+rho30_k1,XGBoost,93.5418
+rho30_k1,LSTM,85.4538
+rho30_k1,Stacking A,98.0827
+rho30_k1,Stacking B,98.7105
+rho40_k1,LR,97.8234
+rho40_k1,RF,88.0301
+rho40_k1,XGBoost,88.1313
+rho40_k1,LSTM,91.3441
+rho40_k1,Stacking A,96.6538
+rho40_k1,Stacking B,97.5801
+rho40_k2,LR,63.0808
+rho40_k2,RF,46.9963
+rho40_k2,XGBoost,24.6999
+rho40_k2,LSTM,34.759
+rho40_k2,Stacking A,85.2201
+rho40_k2,Stacking B,85.9035
+rho40_k4,LR,-109.0844
+rho40_k4,RF,-185.4287
+rho40_k4,XGBoost,-272.1903
+rho40_k4,LSTM,-228.6402
+rho40_k4,Stacking A,9.1279
+rho40_k4,Stacking B,16.798

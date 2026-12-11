@@ -1,0 +1,8 @@
+besaran,nilai
+rerata xH2O pada baris OOF,0.87697
+rerata xH2O seluruh data latih,0.89051
+rerata xH2O 427 baris uji,0.78504
+bias rerata prediksi Linear Regression pada OOF (prediksi - aktual),0.05292
+bias rerata prediksi Random Forest pada OOF (prediksi - aktual),0.06752
+bias rerata prediksi XGBoost pada OOF (prediksi - aktual),0.06706
+bias rerata prediksi LSTM pada OOF (rerata 20 seed),0.06932

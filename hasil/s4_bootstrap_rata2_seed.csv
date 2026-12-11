@@ -1,0 +1,10 @@
+Pembanding (RMSE a - RMSE b),dRMSE_obs,CI95_bawah,CI95_atas,Proporsi<0,CI memuat 0?
+Stacking A - Linear Regression,-0.015306,-0.024578,-0.006247,0.9995,tidak
+Stacking A - Random Forest,-0.018613,-0.029175,-0.009324,1.0,tidak
+Stacking A - XGBoost,-0.02206,-0.032993,-0.011791,1.0,tidak
+Stacking A - LSTM,-0.01892,-0.033634,-0.003956,0.993,tidak
+Stacking B - Linear Regression,-0.015454,-0.023988,-0.007284,1.0,tidak
+Stacking B - Random Forest,-0.018761,-0.02898,-0.009384,1.0,tidak
+Stacking B - XGBoost,-0.022208,-0.03287,-0.012319,1.0,tidak
+Stacking B - LSTM,-0.019068,-0.033902,-0.003753,0.9935,tidak
+Stacking B - Stacking A,-0.000148,-0.001418,0.001173,0.6125,ya
